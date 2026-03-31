@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>thuc hanh
+
+    </title>
+  </head>
+  <body>
+    
+  <style>
+    body { margin:0; font-family: Arial; background:#f5f5f5; }
+    header { background:#0f172a; color:white; padding:20px; text-align:center; }
+    nav { display:flex; justify-content:center; background:#1e293b; }
+    nav a { color:white; padding:15px; text-decoration:none; }
+    nav a:hover { background:#334155; }
+
+    .hero {
+      background:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover;
+      height:350px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+    }
+
+    .hero h1 { font-size:32px; margin-bottom:10px; }
+
+    .cta-btn {
+      background:#22c55e;
+      color:white;
+      padding:12px 25px;
+      margin:10px;
+      border:none;
+      border-radius:6px;
+      font-size:16px;
+      cursor:pointer;
+    }
+
+    .container { padding:20px; }
+
+    .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+
+    .card {
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+
+    .fixed-contact {
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+    }
+
+    .contact-btn {
+      padding:12px;
+      border-radius:50%;
+      border:none;
+      cursor:pointer;
+      color:white;
+      font-size:18px;
+    }
+
+    .call { background:#ef4444; }
+    .zalo { background:#2563eb; }
+
+    footer {
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CÔNG TY CỔ PHẦN TẬP ĐOÀN TELIN</h1>
+  <p>30 năm kinh nghiệm - Uy tín hàng đầu</p>
+</header>
+
+<nav>
+  <a href="#">Trang chủ</a>
+  <a href="#services">Lĩnh vực</a>
+  <a href="#contact">Liên hệ</a>
+</nav>
+
+<div class="hero">
+  <h1>Bất động sản - Đô thị - Năng lượng</h1>
+  <p>Giải pháp đầu tư bền vững</p>
+  <button class="cta-btn" onclick="callNow()">GỌI NGAY</button>
+</div>
+
+<div class="container" id="services">
+  <h2>Lĩnh vực hoạt động</h2>
+  <div class="services">
+    <div class="card">
+      <h3>BĐS Công Nghiệp</h3>
+      <p>Phát triển khu công nghiệp hiện đại, tiềm năng cao.</p>
+    </div>
+
+    <div class="card">
+      <h3>Đô Thị</h3>
+      <p>Quy hoạch và phát triển đô thị bền vững.</p>
+    </div>
+
+    <div class="card">
+      <h3>Năng Lượng Tái Tạo</h3>
+      <p>Đầu tư năng lượng sạch, hướng tới tương lai xanh.</p>
+    </div>
+  </div>
+</div>
+
+<div class="container" id="contact">
+  <h2>Liên hệ</h2>
+  <p><b>Địa chỉ:</b> Toà nhà Amber Riverside, số 15 ngõ 622 Vĩnh Tuy, Hà Nội</p>
+  <p><b>Hotline:</b> 034 783 8234</p>
+</div>
+
+<div class="fixed-contact">
+  <button class="contact-btn call" onclick="callNow()">📞</button>
+  <button class="contact-btn zalo" onclick="chatZalo()">Z</button>
+</div>
+
+<footer>
+  © 2026 TELIN GROUP
+</footer>
+
+<script>
+function callNow(){
+  window.location.href = "tel:0347838234";
+}
+
+function chatZalo(){
+  window.location.href = "https://zalo.me/0347838234";
+}
+</script>
+
+</body>
+</html>
+
+  </body>
+</html>
